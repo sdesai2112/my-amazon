@@ -9,4 +9,6 @@ Main content section shows images and cards for showing shopping categories.
 
 Footer section is having Amazon copyloright imformation, Amazon logo and some relevant information.
 
+Please check below image for **my-amazon**.
+
 <img width="1234" height="1726" alt="image" src="https://github.com/user-attachments/assets/87464e48-a60e-4237-9cac-748f38cfb749" />
